@@ -1,0 +1,6 @@
+{
+  "name": "Rubelle — Strawberry Slow Melt",
+  "description": "A scroll-driven sensory story for Rubelle Strawberry Slow Melt: ripe strawberries melting into ruby coulis over whipped cream and tender shortcake.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
